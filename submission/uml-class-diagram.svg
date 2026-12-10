@@ -35,7 +35,7 @@
 <text class="label" x="507" y="458">1</text>
 <text class="label" x="527" y="603">1..*</text>
 <polyline class="edge" points="430,640 447,640 447,680 464,680" marker-end="url(#triangle)"/>
-<polyline class="edge" points="965,667 944,667 944,698 924,698" marker-end="url(#triangle)"/>
+<polyline class="edge" points="965,723 924,723" marker-end="url(#triangle)"/>
 <polyline class="edge" points="145,890 145,872 265,872 265,724" marker-end="url(#triangle)"/>
 <polyline class="edge" points="390,890 390,872 265,872"/>
 <polyline class="edge" points="635,890 635,872 390,872"/>
@@ -81,42 +81,15 @@
 <path d="M965 328 H1320" stroke="#b3bfcb"/>
 <text class="member" x="978" y="351"># paintComponent(graphics): void</text>
 <g transform="translate(0 29)">
-<rect x="965" y="438" width="355" height="647" rx="6" fill="white" stroke="#8697a9"/>
+<rect x="965" y="438" width="355" height="161" rx="6" fill="white" stroke="#8697a9"/>
 <path d="M966 495 V444 Q966 439 971 439 H1314 Q1319 439 1319 444 V495 Z" fill="#e4edf7"/>
 <text class="label" x="978" y="460">View asset loader</text>
 <text class="name" x="978" y="482">SpriteAtlas</text>
 <path d="M965 497 H1320" stroke="#b3bfcb"/>
-<text class="member" x="978" y="520">-</text>
-<text class="member" x="978" y="538"> </text>
-<text class="member" x="978" y="556">i</text>
-<text class="member" x="978" y="574">m</text>
-<text class="member" x="978" y="592">a</text>
-<text class="member" x="978" y="610">g</text>
-<text class="member" x="978" y="628">e</text>
-<text class="member" x="978" y="646">s</text>
-<text class="member" x="978" y="664">:</text>
-<text class="member" x="978" y="682"> </text>
-<text class="member" x="978" y="700">M</text>
-<text class="member" x="978" y="718">a</text>
-<text class="member" x="978" y="736">p</text>
-<text class="member" x="978" y="754">&lt;</text>
-<text class="member" x="978" y="772">S</text>
-<text class="member" x="978" y="790">p</text>
-<text class="member" x="978" y="808">r</text>
-<text class="member" x="978" y="826">i</text>
-<text class="member" x="978" y="844">t</text>
-<text class="member" x="978" y="862">e</text>
-<text class="member" x="978" y="880">T</text>
-<text class="member" x="978" y="898">y</text>
-<text class="member" x="978" y="916">p</text>
-<text class="member" x="978" y="934">e</text>
-<text class="member" x="978" y="952">,</text>
-<text class="member" x="978" y="970"> </text>
-<text class="member" x="978" y="988">…</text>
-<text class="member" x="978" y="1006">&gt;</text>
-<path d="M965 1025 H1320" stroke="#b3bfcb"/>
-<text class="member" x="978" y="1048">+ sizeOf(type, facing): Size</text>
-<text class="member" x="978" y="1066">~ imageOf(type, facing): BufferedImage</text>
+<text class="member" x="978" y="520">- images: Map&lt;SpriteType, …&gt;</text>
+<path d="M965 539 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="562">+ sizeOf(type, facing): Size</text>
+<text class="member" x="978" y="580">~ imageOf(type, facing): BufferedImage</text>
 </g>
 <g transform="translate(0 29)">
 <rect x="490" y="438" width="375" height="101" rx="6" fill="white" stroke="#8697a9"/>
@@ -154,7 +127,7 @@
 <text class="member" x="53" y="620"># automaticDirection(): Direction</text>
 <text class="member" x="53" y="638"># reachedBoundary(): void</text>
 </g>
-<g transform="translate(0 19)">
+<g transform="translate(0 75)">
 <rect x="965" y="593" width="355" height="101" rx="6" fill="white" stroke="#8697a9"/>
 <path d="M966 650 V599 Q966 594 971 594 H1314 Q1319 594 1319 599 V650 Z" fill="#e4edf7"/>
 <text class="label" x="978" y="615">Model</text>
