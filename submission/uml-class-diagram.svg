@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1064" viewBox="0 0 1360 1064" role="img" aria-labelledby="title desc">
+<title id="title">Game World UML class diagram</title>
+<desc id="desc">Swing MVC architecture and the Template Method game object hierarchy.</desc>
+<defs>
+  <marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#42556b" stroke-width="1.2"/>
+  </marker>
+  <marker id="triangle" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+    <path d="M1 1 L13 7 L1 13 Z" fill="white" stroke="#42556b" stroke-width="1.2"/>
+  </marker>
+  <marker id="diamond" viewBox="0 0 16 12" refX="1" refY="6" markerWidth="12" markerHeight="10" orient="auto">
+    <path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#42556b"/>
+  </marker>
+</defs>
+<style>
+  text {font-family: system-ui, sans-serif; fill: #122338}
+  .headline {font-size: 29px; font-weight: 700}
+  .label {font-size: 13px; font-weight: 600; fill: #42556b}
+  .name {font-size: 17px; font-weight: 700}
+  .member {font: 14px ui-monospace, monospace}
+  .edge {fill: none; stroke: #42556b; stroke-width: 1.7; stroke-linejoin: round}
+</style>
+<rect width="1360" height="1064" fill="#f7f9fc"/>
+<text class="headline" x="40" y="50">Game World UML class diagram</text>
+
+<polyline class="edge" points="545,123 200,123 200,209" marker-end="url(#open)" stroke-dasharray="6 4"/>
+<polyline class="edge" points="835,123 1160,123 1160,209" marker-end="url(#open)" stroke-dasharray="6 4"/>
+<polyline class="edge" points="690,177 690,209" marker-end="url(#open)" stroke-dasharray="6 4"/>
+<polyline class="edge" points="395,296 480,296" marker-end="url(#open)"/>
+<polyline class="edge" points="965,296 885,296" marker-end="url(#open)"/>
+<polyline class="edge" points="1160,370 1160,467" marker-end="url(#open)"/>
+<polyline class="edge" points="965,528 865,528" marker-end="url(#triangle)" stroke-dasharray="6 4"/>
+<polyline class="edge" points="885,365 919,365 919,505 865,505" marker-end="url(#open)"/>
+<polyline class="edge" points="500,442 500,453 468,453 468,588 520,588 520,610" marker-start="url(#diamond)"/>
+<text class="label" x="507" y="458">1</text>
+<text class="label" x="527" y="603">1..*</text>
+<polyline class="edge" points="430,640 447,640 447,680 464,680" marker-end="url(#triangle)"/>
+<polyline class="edge" points="965,667 944,667 944,698 924,698" marker-end="url(#triangle)"/>
+<polyline class="edge" points="145,890 145,872 265,872 265,724" marker-end="url(#triangle)"/>
+<polyline class="edge" points="390,890 390,872 265,872"/>
+<polyline class="edge" points="635,890 635,872 390,872"/>
+<rect x="545" y="76" width="290" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M546 133 V82 Q546 77 551 77 H829 Q834 77 834 82 V133 Z" fill="#e4edf7"/>
+<text class="label" x="558" y="98">Application entry point</text>
+<text class="name" x="558" y="120">GameWorld</text>
+<path d="M545 135 H835" stroke="#b3bfcb"/>
+<text class="member" x="558" y="158">+ main(args: String[]): void</text>
+<rect x="40" y="209" width="355" height="233" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M41 266 V215 Q41 210 46 210 H389 Q394 210 394 215 V266 Z" fill="#e4edf7"/>
+<text class="label" x="53" y="231">Controller</text>
+<text class="name" x="53" y="253">GameController</text>
+<path d="M40 268 H395" stroke="#b3bfcb"/>
+<text class="member" x="53" y="291">- model: WorldModel</text>
+<text class="member" x="53" y="309">- canvas: Canvas</text>
+<text class="member" x="53" y="327">- timer: Timer</text>
+<text class="member" x="53" y="345">- heldDirections: List&lt;Direction&gt;</text>
+<text class="member" x="53" y="363">- tabHeld: boolean</text>
+<path d="M40 382 H395" stroke="#b3bfcb"/>
+<text class="member" x="53" y="405">+ start(window: JFrame): void</text>
+<text class="member" x="53" y="423">- tick(): void</text>
+<rect x="480" y="209" width="405" height="233" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M481 266 V215 Q481 210 486 210 H879 Q884 210 884 215 V266 Z" fill="#e4edf7"/>
+<text class="label" x="493" y="231">Model</text>
+<text class="name" x="493" y="253">WorldModel</text>
+<path d="M480 268 H885" stroke="#b3bfcb"/>
+<text class="member" x="493" y="291">- objects: List&lt;GameObject&gt;</text>
+<text class="member" x="493" y="309">- metrics: SpriteMetrics</text>
+<text class="member" x="493" y="327">- selectionIndex: int</text>
+<path d="M480 346 H885" stroke="#b3bfcb"/>
+<text class="member" x="493" y="369">+ selectNext(): void</text>
+<text class="member" x="493" y="387">+ selectionAllows(direction): boolean</text>
+<text class="member" x="493" y="405">+ tick(width, height, input): void</text>
+<text class="member" x="493" y="423">+ sprites(): List&lt;SpriteState&gt;</text>
+<rect x="965" y="209" width="355" height="161" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M966 266 V215 Q966 210 971 210 H1314 Q1319 210 1319 215 V266 Z" fill="#e4edf7"/>
+<text class="label" x="978" y="231">View · extends JPanel</text>
+<text class="name" x="978" y="253">Canvas</text>
+<path d="M965 268 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="291">- model: WorldModel</text>
+<text class="member" x="978" y="309">- atlas: SpriteAtlas</text>
+<path d="M965 328 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="351"># paintComponent(graphics): void</text>
+<g transform="translate(0 29)">
+<rect x="965" y="438" width="355" height="647" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M966 495 V444 Q966 439 971 439 H1314 Q1319 439 1319 444 V495 Z" fill="#e4edf7"/>
+<text class="label" x="978" y="460">View asset loader</text>
+<text class="name" x="978" y="482">SpriteAtlas</text>
+<path d="M965 497 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="520">-</text>
+<text class="member" x="978" y="538"> </text>
+<text class="member" x="978" y="556">i</text>
+<text class="member" x="978" y="574">m</text>
+<text class="member" x="978" y="592">a</text>
+<text class="member" x="978" y="610">g</text>
+<text class="member" x="978" y="628">e</text>
+<text class="member" x="978" y="646">s</text>
+<text class="member" x="978" y="664">:</text>
+<text class="member" x="978" y="682"> </text>
+<text class="member" x="978" y="700">M</text>
+<text class="member" x="978" y="718">a</text>
+<text class="member" x="978" y="736">p</text>
+<text class="member" x="978" y="754">&lt;</text>
+<text class="member" x="978" y="772">S</text>
+<text class="member" x="978" y="790">p</text>
+<text class="member" x="978" y="808">r</text>
+<text class="member" x="978" y="826">i</text>
+<text class="member" x="978" y="844">t</text>
+<text class="member" x="978" y="862">e</text>
+<text class="member" x="978" y="880">T</text>
+<text class="member" x="978" y="898">y</text>
+<text class="member" x="978" y="916">p</text>
+<text class="member" x="978" y="934">e</text>
+<text class="member" x="978" y="952">,</text>
+<text class="member" x="978" y="970"> </text>
+<text class="member" x="978" y="988">…</text>
+<text class="member" x="978" y="1006">&gt;</text>
+<path d="M965 1025 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="1048">+ sizeOf(type, facing): Size</text>
+<text class="member" x="978" y="1066">~ imageOf(type, facing): BufferedImage</text>
+</g>
+<g transform="translate(0 29)">
+<rect x="490" y="438" width="375" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M491 495 V444 Q491 439 496 439 H859 Q864 439 864 444 V495 Z" fill="#e4edf7"/>
+<text class="label" x="503" y="460">«interface» · Model</text>
+<text class="name" x="503" y="482">SpriteMetrics</text>
+<path d="M490 497 H865" stroke="#b3bfcb"/>
+<text class="member" x="503" y="520">+ sizeOf(type, facing): Size</text>
+</g>
+<g transform="translate(0 44)">
+<rect x="464" y="566" width="460" height="251" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M465 623 V572 Q465 567 470 567 H918 Q923 567 923 572 V623 Z" fill="#e4edf7"/>
+<text class="label" x="477" y="588">«abstract» · Model</text>
+<text class="name" x="477" y="610">GameObject</text>
+<path d="M464 625 H924" stroke="#b3bfcb"/>
+<text class="member" x="477" y="648">- type: SpriteType</text>
+<text class="member" x="477" y="666">- allowedDirections: List&lt;Direction&gt;</text>
+<text class="member" x="477" y="684">- x, y: int</text>
+<text class="member" x="477" y="702">- facing: Direction</text>
+<path d="M464 721 H924" stroke="#b3bfcb"/>
+<text class="member" x="477" y="744">~ advance(selected, input, width, height, metrics)</text>
+<text class="member" x="477" y="762">+ allows(direction): boolean</text>
+<text class="member" x="477" y="780"># automaticDirection(): Direction</text>
+<text class="member" x="477" y="798"># reachedBoundary(): void</text>
+</g>
+<g transform="translate(0 67)">
+<rect x="40" y="478" width="390" height="179" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M41 535 V484 Q41 479 46 479 H424 Q429 479 429 484 V535 Z" fill="#e4edf7"/>
+<text class="label" x="53" y="500">«abstract» · Model</text>
+<text class="name" x="53" y="522">PatrollingGameObject</text>
+<path d="M40 537 H430" stroke="#b3bfcb"/>
+<text class="member" x="53" y="560">- route: List&lt;Direction&gt;</text>
+<text class="member" x="53" y="578">- nextLeg: int</text>
+<path d="M40 597 H430" stroke="#b3bfcb"/>
+<text class="member" x="53" y="620"># automaticDirection(): Direction</text>
+<text class="member" x="53" y="638"># reachedBoundary(): void</text>
+</g>
+<g transform="translate(0 19)">
+<rect x="965" y="593" width="355" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M966 650 V599 Q966 594 971 594 H1314 Q1319 594 1319 599 V650 Z" fill="#e4edf7"/>
+<text class="label" x="978" y="615">Model</text>
+<text class="name" x="978" y="637">Type_D_GameObject</text>
+<path d="M965 652 H1320" stroke="#b3bfcb"/>
+<text class="member" x="978" y="675"># automaticDirection(): Direction</text>
+</g>
+<g transform="translate(0 127)">
+<rect x="40" y="763" width="210" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M41 820 V769 Q41 764 46 764 H244 Q249 764 249 769 V820 Z" fill="#e4edf7"/>
+<text class="label" x="53" y="785">Model</text>
+<text class="name" x="53" y="807">Type_A_GameObject</text>
+<path d="M40 822 H250" stroke="#b3bfcb"/>
+<text class="member" x="53" y="845">+ constructor(x, y)</text>
+</g>
+<g transform="translate(0 127)">
+<rect x="285" y="763" width="210" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M286 820 V769 Q286 764 291 764 H489 Q494 764 494 769 V820 Z" fill="#e4edf7"/>
+<text class="label" x="298" y="785">Model</text>
+<text class="name" x="298" y="807">Type_B_GameObject</text>
+<path d="M285 822 H495" stroke="#b3bfcb"/>
+<text class="member" x="298" y="845">+ constructor(x, y)</text>
+</g>
+<g transform="translate(0 127)">
+<rect x="530" y="763" width="210" height="101" rx="6" fill="white" stroke="#8697a9"/>
+<path d="M531 820 V769 Q531 764 536 764 H734 Q739 764 739 769 V820 Z" fill="#e4edf7"/>
+<text class="label" x="543" y="785">Model</text>
+<text class="name" x="543" y="807">Type_C_GameObject</text>
+<path d="M530 822 H740" stroke="#b3bfcb"/>
+<text class="member" x="543" y="845">+ constructor(x, y)</text>
+</g>
+<text class="label" x="40" y="1015">+ public   − private   # protected   ~ package-private · Selected members shown</text>
+<polyline class="edge" points="42,1040 76,1040" marker-end="url(#triangle)"/>
+<text class="label" x="86" y="1045">Inheritance</text>
+<polyline class="edge" points="205,1040 239,1040" marker-end="url(#triangle)" stroke-dasharray="6 4"/>
+<text class="label" x="249" y="1045">Interface realization</text>
+<polyline class="edge" points="414,1040 448,1040" marker-end="url(#open)"/>
+<text class="label" x="458" y="1045">Association</text>
+<polyline class="edge" points="568,1040 602,1040" marker-end="url(#open)" stroke-dasharray="6 4"/>
+<text class="label" x="612" y="1045">Dependency</text>
+<polyline class="edge" points="720,1040 754,1040" marker-start="url(#diamond)"/>
+<text class="label" x="764" y="1045">Composition</text>
+</svg>
